@@ -24,7 +24,7 @@ export const DEFAULT_CONFIG = {
   knownCities: [],
   competitors: [],
   fitKeywords: ['deliver(y|ies|s|ing)?', 'order online'],
-  userAgent: 'LeadFinder/1.0 (+https://github.com/sn00k13/lead-finder-skill)',
+  userAgent: 'LeadFinder/1.0 (+https://github.com/sn00k13/admin-skills)',
 };
 
 const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v);

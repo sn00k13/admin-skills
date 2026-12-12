@@ -21,5 +21,5 @@
     { "name": "US Foods", "pattern": "us ?foods" }
   ],
   "fitKeywords": ["wholesale", "catering", "deliver(y|ies|s|ing)?"],
-  "userAgent": "LeadFinder/1.0 (+https://github.com/sn00k13/lead-finder-skill)"
+  "userAgent": "LeadFinder/1.0 (+https://github.com/sn00k13/admin-skills)"
 }

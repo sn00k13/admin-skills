@@ -1,13 +1,13 @@
 {
-  "name": "lead-finder-skill",
+  "name": "admin-skills",
   "version": "1.0.0",
   "private": true,
   "license": "MIT",
-  "description": "Claude Code skill: find, enrich and score local business leads. Zero dependencies.",
+  "description": "Claude Code skills by sn00k13. Zero dependencies.",
   "type": "module",
   "engines": { "node": ">=18.17" },
   "scripts": {
-    "test": "node --test skills/lead-finder/scripts/test/rules.test.mjs",
-    "find": "node skills/lead-finder/scripts/find-leads.mjs"
+    "test": "node --test \"plugins/*/skills/*/scripts/test/*.test.mjs\"",
+    "test:lead-finder": "node --test plugins/lead-finder/skills/lead-finder/scripts/test/rules.test.mjs"
   }
 }

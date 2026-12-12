@@ -21,8 +21,8 @@ list of local businesses with contact details and ready-to-edit outreach drafts.
 In Claude Code:
 
 ```
-/plugin marketplace add sn00k13/lead-finder-skill
-/plugin install lead-finder@lead-finder-marketplace
+/plugin marketplace add sn00k13/admin-skills
+/plugin install lead-finder@sn00k13-admin-skills
 ```
 
 ### By hand
@@ -30,15 +30,15 @@ In Claude Code:
 Copy `skills/lead-finder` to your personal skills folder:
 
 ```bash
-git clone https://github.com/sn00k13/lead-finder-skill
-cp -r lead-finder-skill/skills/lead-finder ~/.claude/skills/lead-finder
+git clone https://github.com/sn00k13/admin-skills
+cp -r admin-skills/plugins/lead-finder/skills/lead-finder ~/.claude/skills/lead-finder
 ```
 
 On Windows, the folder is `C:\Users\<you>\.claude\skills\lead-finder`.
 
 ### Without Claude
 
-The script also runs on its own:
+The script also runs on its own, from the `plugins/lead-finder` folder:
 
 ```bash
 node skills/lead-finder/scripts/find-leads.mjs --query "bakeries in Austin" --stub
@@ -104,7 +104,7 @@ budget alert in Google Cloud. Reading websites costs nothing.
 ## Development
 
 ```bash
-npm test     # 36 unit tests for the pure rules (node:test, no dependencies)
+npm test     # from the repo root: 36 unit tests for the pure rules (node:test, no dependencies)
 ```
 
 - `skills/lead-finder/scripts/lib/rules.mjs`: request parsing, categories, phones, contact
@@ -114,9 +114,9 @@ npm test     # 36 unit tests for the pure rules (node:test, no dependencies)
   every redirect.
 - `skills/lead-finder/scripts/find-leads.mjs`: the CLI.
 
-Before publishing a new version, run `claude plugin validate ./` and update `version` in
+Before publishing a new version, run `claude plugin validate ./plugins/lead-finder` and `claude plugin validate ./`, and update `version` in
 `.claude-plugin/plugin.json`.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](../../LICENSE).

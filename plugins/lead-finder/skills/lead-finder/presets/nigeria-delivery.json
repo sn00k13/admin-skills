@@ -32,5 +32,5 @@
     { "name": "Bolt Food", "pattern": "bolt\\s*food|food\\.bolt" }
   ],
   "fitKeywords": ["deliver(y|ies|ed|s|ing)?", "dispatch rider", "doorstep"],
-  "userAgent": "LeadFinder/1.0 (+https://github.com/sn00k13/lead-finder-skill)"
+  "userAgent": "LeadFinder/1.0 (+https://github.com/sn00k13/admin-skills)"
 }
