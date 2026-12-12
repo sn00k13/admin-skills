@@ -1,0 +1,10 @@
+{
+  "name": "ai-number-guard",
+  "version": "1.0.0",
+  "description": "Check every number in an AI model's answer against the data it was given and flag made-up figures. TypeScript and Python, no dependencies.",
+  "author": { "name": "Ugochukwu Okonkwo", "url": "https://github.com/sn00k13" },
+  "homepage": "https://github.com/sn00k13/admin-skills/tree/main/plugins/ai-number-guard",
+  "repository": "https://github.com/sn00k13/admin-skills",
+  "license": "MIT",
+  "keywords": ["ai", "llm", "hallucination", "guardrails", "analytics"]
+}

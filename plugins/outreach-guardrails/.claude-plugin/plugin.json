@@ -1,0 +1,10 @@
+{
+  "name": "outreach-guardrails",
+  "version": "1.0.0",
+  "description": "Bulk SMS and email with the safeguards built in: preview, opt-out links and one-click unsubscribe, permanent suppression list, frequency and daily caps, send-time re-checks, no double sends. Termii, Twilio, Resend.",
+  "author": { "name": "Ugochukwu Okonkwo", "url": "https://github.com/sn00k13" },
+  "homepage": "https://github.com/sn00k13/admin-skills/tree/main/plugins/outreach-guardrails",
+  "repository": "https://github.com/sn00k13/admin-skills",
+  "license": "MIT",
+  "keywords": ["sms", "email", "marketing", "unsubscribe", "compliance", "termii", "twilio", "resend"]
+}

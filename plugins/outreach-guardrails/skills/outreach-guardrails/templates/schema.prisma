@@ -1,0 +1,74 @@
+// Prisma models behind OutreachStore. Merge into schema.prisma and adapt the contact relation.
+// Add to the model you message (Lead, Customer, ...):
+//   marketingOptOut Boolean   @default(false)
+//   optOutAt        DateTime?
+//   stopCode        String?   @unique @db.VarChar(10)
+
+enum OutreachChannel {
+  SMS
+  EMAIL
+}
+
+enum OutreachBroadcastStatus {
+  SENDING
+  SENT
+  CANCELLED
+}
+
+enum OutreachRecipientStatus {
+  PENDING
+  SENDING
+  SENT
+  FAILED
+  SKIPPED
+}
+
+/// Opt-outs by phone/email, independent of contacts: survives deletion and re-import.
+model OutreachSuppression {
+  channel   OutreachChannel
+  key       String          @db.VarChar(320) /// phoneKey() or lower-cased email
+  reason    String          @db.VarChar(200)
+  createdAt DateTime        @default(now())
+
+  @@id([channel, key])
+  @@map("outreach_suppressions")
+}
+
+model OutreachBroadcast {
+  id           String                  @id @default(uuid())
+  name         String                  @db.VarChar(120)
+  channels     OutreachChannel[]
+  body         String
+  emailSubject String?                 @db.VarChar(120)
+  ctaUrl       String?
+  status       OutreachBroadcastStatus @default(SENDING)
+  createdBy    String
+  createdAt    DateTime                @default(now())
+  completedAt  DateTime?
+  recipients   OutreachRecipient[]
+
+  @@map("outreach_broadcasts")
+}
+
+model OutreachRecipient {
+  id          String                  @id @default(uuid())
+  broadcastId String
+  broadcast   OutreachBroadcast       @relation(fields: [broadcastId], references: [id], onDelete: Cascade)
+  contactId   String
+  channel     OutreachChannel
+  status      OutreachRecipientStatus
+  error       String?                 @db.VarChar(200)
+  createdAt   DateTime                @default(now())
+  updatedAt   DateTime                @updatedAt
+  sentAt      DateTime?
+
+  @@unique([broadcastId, contactId, channel])
+  @@index([broadcastId, status])
+  @@index([contactId, status, sentAt])
+  @@index([channel, createdAt])
+  @@map("outreach_recipients")
+}
+
+// claimRecipient with Prisma:
+//   const { count } = await prisma.outreachRecipient.updateMany({ where: { id, status: 'PENDING' }, data: { status: 'SENDING' } });
+//   return count === 1;

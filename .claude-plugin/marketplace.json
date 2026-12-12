@@ -7,6 +7,21 @@
       "name": "lead-finder",
       "source": "./plugins/lead-finder",
       "description": "Find local businesses, read their websites for contacts, score them as sales leads and draft outreach. Never sends anything."
+    },
+    {
+      "name": "app-version-gate",
+      "source": "./plugins/app-version-gate",
+      "description": "Forced and optional mobile app updates with per-platform admin settings and release notes. Never locks users out when the check fails."
+    },
+    {
+      "name": "ai-number-guard",
+      "source": "./plugins/ai-number-guard",
+      "description": "Check every number in an AI model's answer against the data it was given and flag made-up figures. TypeScript and Python."
+    },
+    {
+      "name": "outreach-guardrails",
+      "source": "./plugins/outreach-guardrails",
+      "description": "Bulk SMS and email with opt-out, suppression list, caps, send-time re-checks and no double sends built in."
     }
   ]
 }

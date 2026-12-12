@@ -1,0 +1,10 @@
+{
+  "name": "app-version-gate",
+  "version": "1.0.0",
+  "description": "Forced and optional mobile app updates: a public /app-version endpoint, per-platform admin settings with release notes, and an UpdateGate that never locks users out when the check fails.",
+  "author": { "name": "Ugochukwu Okonkwo", "url": "https://github.com/sn00k13" },
+  "homepage": "https://github.com/sn00k13/admin-skills/tree/main/plugins/app-version-gate",
+  "repository": "https://github.com/sn00k13/admin-skills",
+  "license": "MIT",
+  "keywords": ["mobile", "expo", "react-native", "force-update", "release-notes"]
+}

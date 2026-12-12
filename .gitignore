@@ -4,3 +4,5 @@ lead-finder.config.json
 *.csv
 .env
 .env.*
+__pycache__/
+*.pyc

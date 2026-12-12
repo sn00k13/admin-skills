@@ -5,9 +5,11 @@
   "license": "MIT",
   "description": "Claude Code skills by sn00k13. Zero dependencies.",
   "type": "module",
-  "engines": { "node": ">=18.17" },
+  "engines": {
+    "node": ">=18.17"
+  },
   "scripts": {
-    "test": "node --test \"plugins/*/skills/*/scripts/test/*.test.mjs\"",
-    "test:lead-finder": "node --test plugins/lead-finder/skills/lead-finder/scripts/test/rules.test.mjs"
+    "test": "node --test \"plugins/*/skills/*/scripts/test/*.test.mjs\" \"plugins/*/skills/*/tests/*.test.ts\"",
+    "test:python": "python3 -I -m unittest discover -s plugins/ai-number-guard/skills/ai-number-guard/tests"
   }
 }
