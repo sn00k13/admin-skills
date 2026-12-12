@@ -1,0 +1,6 @@
+node_modules/
+lead-finder-output/
+lead-finder.config.json
+*.csv
+.env
+.env.*

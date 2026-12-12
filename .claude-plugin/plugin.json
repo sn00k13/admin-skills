@@ -1,0 +1,10 @@
+{
+  "name": "lead-finder",
+  "version": "1.0.0",
+  "description": "Find local businesses on Google Maps, read their websites for contacts, score them as sales leads and draft first-contact messages. Never sends anything.",
+  "author": { "name": "Ugochukwu Okonkwo", "url": "https://github.com/sn00k13" },
+  "homepage": "https://github.com/sn00k13/lead-finder-skill",
+  "repository": "https://github.com/sn00k13/lead-finder-skill",
+  "license": "MIT",
+  "keywords": ["leads", "prospecting", "sales", "google-places", "crm"]
+}

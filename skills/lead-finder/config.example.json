@@ -1,0 +1,25 @@
+{
+  "business": {
+    "name": "Acme Catering Supplies",
+    "senderName": "Sam Lee",
+    "pitch": "We supply {category} in {place} with packaging and ingredients, delivered next day with no minimum order.",
+    "callToAction": "Here is our price list: {link}",
+    "emailSubject": "Supplies for {name}",
+    "link": "https://example.com/price-list"
+  },
+  "search": { "regionCode": "US", "languageCode": "en", "countryName": "USA" },
+  "phone": { "countryCode": "1", "nationalPrefix": "", "nationalDigits": [10, 10] },
+  "categories": [
+    { "id": "bakery", "label": "Bakery", "plural": "bakeries", "keywords": ["baker(y|ies)", "cakes?", "pastr(y|ies)"], "placeTypes": ["bakery", "pastry_shop", "cake_shop", "dessert_shop"] },
+    { "id": "cafe", "label": "Cafe", "plural": "cafes", "keywords": ["cafes?", "coffee( shops?)?"], "placeTypes": ["cafe", "coffee_shop"] },
+    { "id": "restaurant", "label": "Restaurant", "plural": "restaurants", "keywords": ["restaurants?", "eater(y|ies)", "diners?", "food"], "placeTypes": ["restaurant", "*_restaurant", "meal_takeaway", "diner"] }
+  ],
+  "categoryNameBlockTypes": [],
+  "knownCities": ["Austin", "San Antonio", "Houston", "Dallas"],
+  "competitors": [
+    { "name": "Sysco", "pattern": "sysco" },
+    { "name": "US Foods", "pattern": "us ?foods" }
+  ],
+  "fitKeywords": ["wholesale", "catering", "deliver(y|ies|s|ing)?"],
+  "userAgent": "LeadFinder/1.0 (+https://github.com/sn00k13/lead-finder-skill)"
+}

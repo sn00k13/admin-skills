@@ -1,0 +1,12 @@
+{
+  "name": "lead-finder-marketplace",
+  "owner": { "name": "Ugochukwu Okonkwo" },
+  "description": "Lead finder skill for Claude Code",
+  "plugins": [
+    {
+      "name": "lead-finder",
+      "source": "./",
+      "description": "Find local businesses, read their websites for contacts, score them as sales leads and draft outreach. Never sends anything."
+    }
+  ]
+}

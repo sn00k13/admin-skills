@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Your Delivery App",
+    "senderName": "",
+    "pitch": "{brand} is a delivery app serving {place}. We bring you orders, our riders deliver them, and there is no sign-up fee.",
+    "callToAction": "Would you be open to listing {name} with us? It takes a few minutes: {link}",
+    "emailSubject": "Listing {name} on {brand}",
+    "link": "https://example.com/join"
+  },
+  "search": { "regionCode": "NG", "languageCode": "en", "countryName": "Nigeria" },
+  "phone": { "countryCode": "234", "nationalPrefix": "0", "nationalDigits": [7, 10] },
+  "categories": [
+    { "id": "pharmacy", "label": "Pharmacy", "plural": "pharmacies", "keywords": ["pharmac(y|ies)", "chemists?", "drug ?stores?"], "placeTypes": ["pharmacy", "drugstore"] },
+    { "id": "bakery", "label": "Bakery", "plural": "bakeries", "keywords": ["baker(y|ies)", "cakes?", "bread", "pastr(y|ies)", "confectioner(y|ies)"], "placeTypes": ["bakery", "pastry_shop", "cake_shop", "confectionery", "dessert_shop", "donut_shop"] },
+    { "id": "butcher", "label": "Butcher", "plural": "butchers", "keywords": ["butchers?", "butcher(y|ies)", "meat shops?", "meat", "abattoirs?", "frozen foods?"], "placeTypes": ["butcher_shop"] },
+    { "id": "gas", "label": "Cooking gas", "plural": "cooking gas vendors", "keywords": ["cooking gas", "gas (plants?|refill|stations?|shops?|vendors?|dealers?)", "lpg", "gas"], "placeTypes": [] },
+    { "id": "drinks", "label": "Drinks", "plural": "drinks shops", "keywords": ["drinks?", "wines?", "liquor", "spirits", "beverages?", "juice", "smoothies?", "bars?"], "placeTypes": ["liquor_store", "bar", "wine_bar", "pub", "juice_shop"] },
+    { "id": "grocery", "label": "Supermarket", "plural": "supermarkets and shops", "keywords": ["super ?markets?", "grocer(y|ies)", "mini ?marts?", "marts?", "provisions?", "convenience stores?", "stores?"], "placeTypes": ["supermarket", "grocery_store", "convenience_store", "market", "food_store", "wholesaler"] },
+    { "id": "restaurant", "label": "Restaurant", "plural": "restaurants", "keywords": ["restaurants?", "eater(y|ies)", "food", "kitchens?", "bukas?", "bukka", "grills?", "fast food", "shawarma", "pizza", "cafes?", "canteens?", "suya", "amala"], "placeTypes": ["restaurant", "*_restaurant", "meal_takeaway", "meal_delivery", "cafe", "coffee_shop", "food_court", "fast_food", "sandwich_shop", "diner", "cafeteria"] }
+  ],
+  "categoryNameBlockTypes": ["gas_station"],
+  "knownCities": [
+    "Port Harcourt", "Lagos", "Abuja", "Ibadan", "Kano", "Enugu", "Benin City", "Benin", "Uyo", "Calabar", "Owerri", "Warri",
+    "Aba", "Kaduna", "Jos", "Abeokuta", "Ilorin", "Asaba", "Onitsha", "Yenagoa", "Akure", "Awka", "Umuahia", "Lokoja", "Makurdi",
+    "Osogbo", "Ado Ekiti", "Abakaliki", "Minna", "Sokoto", "Maiduguri", "Bauchi", "Yola", "Ikeja", "Lekki"
+  ],
+  "competitors": [
+    { "name": "Chowdeck", "pattern": "chowdeck" },
+    { "name": "Glovo", "pattern": "glovo" },
+    { "name": "HeyFood", "pattern": "hey ?food" },
+    { "name": "Jumia Food", "pattern": "jumia\\s*food|food\\.jumia" },
+    { "name": "Bolt Food", "pattern": "bolt\\s*food|food\\.bolt" }
+  ],
+  "fitKeywords": ["deliver(y|ies|ed|s|ing)?", "dispatch rider", "doorstep"],
+  "userAgent": "LeadFinder/1.0 (+https://github.com/sn00k13/lead-finder-skill)"
+}
